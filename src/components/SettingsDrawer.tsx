@@ -37,7 +37,7 @@ export function SettingsDrawer() {
 
   useEffect(() => {
     if (!settingsOpen) return;
-    const shareUrl = window.location.origin;
+    const shareUrl = `${window.location.origin}${window.location.pathname}`;
     QRCode.toDataURL(shareUrl, {
       width: 176,
       margin: 2,
